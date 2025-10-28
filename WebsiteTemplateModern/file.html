@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Kay Endörfer | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!--Google Fonts -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap">
+
+
+    <!-- Load the particles.js library from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+
+</head>
+<body>
+
+    <!-- Particle Container -->
+    <div id="particles-js"></div>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <a href="#about" class="nav-link">About Me</a>
+        <a href="#projects" class="cta-button">See My Work</a>
+        <a href="#skills" class="nav-link">My Skills</a>
+        <a href="#contact" class="nav-link">Contact Me</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm [Kay Endörfer]</h1>
+            <p>Web Developer | Infrastructure Engineer | Motorcycle Enthusiast</p>
+            <a href="#projects" class="cta-button">See My Work</a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I’m a web developer with a passion for creating futuristic, high-performance websites...</p>
+    </section>
+
+<!-- Projects Section -->
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="projects-grid">
+        <!-- Each circle represents a project -->
+        <div class="project-circle" data-project="project1">
+            <p>Project 1</p>
+        </div>
+        <div class="project-circle" data-project="project2">
+            <p>Project 2</p>
+        </div>
+        <div class="project-circle" data-project="project3">
+            <p>Project 3</p>
+        </div>
+        <!-- Add more circles as needed -->
+    </div>
+</section>
+
+<!-- Modal for Project Details -->
+<div id="project-modal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3 id="modal-title">Project Title</h3>
+        <p id="modal-description">Project description goes here...</p>
+        <a id="modal-link" href="#" target="_blank">Open Project</a>
+
+
+<!--   Tic Tac Toe Game-->
+
+<div id="tictactoe-container" style="display: none;"
+        <h3>Tic Tac Toc</h3>
+        <div id="tictactoe-board"></div>
+        <button id="restart-game">Restart Game</button>
+
+        </div>
+    </div>
+</div>
+
+
+
+
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-grid">
+            <!-- HTML Skill Card with Flip Effect -->
+            <div class="flip-card" id="html-skill">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        HTML / HTML5
+                    </div>
+                    <div class="flip-card-back">
+                        <p>Hypertext Markup Language (HTML) is the standard for creating web pages, with HTML5 introducing new elements and APIs.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CSS Skill Card with Flip Effect -->
+            <div class="flip-card" id="css-skill">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        CSS
+                    </div>
+                    <div class="flip-card-back">
+                        <p>Cascading Style Sheets (CSS) is used to style and design the look and formatting of web pages.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JavaScript Skill Card with Flip Effect -->
+            <div class="flip-card" id="js-skill">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        JavaScript
+                    </div>
+                    <div class="flip-card-back">
+                        <p>JavaScript is a programming language that enables interactive and dynamic features on websites.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- React Skill Card with Flip Effect -->
+            <div class="flip-card" id="react-skill">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        React
+                    </div>
+                    <div class="flip-card-back">
+                        <p>React is a JavaScript library for building user interfaces, especially single-page applications.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- REST API Skill Card with Flip Effect -->
+            <div class="flip-card" id="restapi-skill">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        REST API
+                    </div>
+                    <div class="flip-card-back">
+                        <p>REST APIs allow communication between client and server, facilitating data exchange in web applications.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Kay Endörfer</p> 
+    </footer>
+
+    <!-- Link to the JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
